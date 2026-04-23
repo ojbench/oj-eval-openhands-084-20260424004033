@@ -1,0 +1,11 @@
+
+# Test outputs
+output*.txt
+output.txt
+
+# Compiled binaries
+test
+
+# Temporary files
+*.tmp
+*.log
